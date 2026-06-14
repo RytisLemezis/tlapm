@@ -71,6 +71,7 @@ let cas_of_obl ~(cfg : Config.t) (uri : LspT.DocumentUri.t) (ps : PS.t)
     [
       Of_goal.code_actions ~cfg uri ps ps_parent o.obl.core;
       Of_assm.code_actions ~cfg uri ps ps_parent o.obl.core.context;
+      Smt_decompose.code_actions ~uri ~ps o.obl.core;
     ]
 
 (* Code Actions of Proof Step *)
